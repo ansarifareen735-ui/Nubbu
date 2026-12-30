@@ -10,8 +10,8 @@ from telegram.ext import (Application, CallbackQueryHandler, CommandHandler,
 
 # ========== SETTINGS ==========
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
-ADMIN_ID = 6295730125
-GROUP_ID = -5254377062
+ADMIN_ID = 6942980345
+GROUP_ID = -1005881297626
 UPI_ID = "kingbano@fam"
 PRICES = {
     "1": 75,
