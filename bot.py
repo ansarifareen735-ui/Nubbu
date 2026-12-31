@@ -37,7 +37,7 @@ DELETE_AFTER = 20  # seconds
 # Example:  "1": ["KEY_1", "KEY_2"],
 # Photo keys (same tarika: bot ko photo bhejo)
 VIDEOS = {}
-DEMO_LINK = "https://t.me/+0HVhA6kebg8yNjc1"
+DEMO_LINK = "https://t.me/+EpYSRXPO2JxhOGRl"
 WELCOME_PHOTOS = []   # ["KEY_1", "KEY_2"]
 QR_PHOTO = "AgACAgUAAxkBAAMlazXQXGw2RRKmgnwYwjfg_eWzzxkAAmgWaxtzlrFV4hKO1YNG6MIBAAMCAAN5AAM9BA"         # "KEY"
 
