@@ -32,11 +32,11 @@ PACKS = ["🔥 ᴄʜɪʟᴅ ᴘᴏᴍ • ₹75", "💎 ɢᴀʏʏ ᴍɪx •₹4
          "🎁 ꜱɴᴀᴘᴄʜᴀᴛ ₹40", "🚀 ʀ@ᴘᴇ₹55", "💖 ᴅᴇꜱɪ ᴍᴀᴀʟ. ₹35", "🌟 ꜱʜᴜʙʜᴀꜱʜʀᴇᴇ •₹35",
          "🏆 ᴄᴘ+ᴍᴏᴍ ꜱᴏɴ •₹120", "⚡ ᴠɪᴘ-1₹119", "🎉 ᴀʟʟ ɪɴ ᴏɴᴇ •₹250"]
 DELETE_AFTER = 20  # seconds
-
 # ===== VIDEO KEYS =====
 # Bot ko private me video bhejo, wo key dega. Yahan quotes me paste karo.
 # Example:  "1": ["KEY_1", "KEY_2"],
 # Photo keys (same tarika: bot ko photo bhejo)
+VIDEOS = {}
 WELCOME_PHOTOS = []   # ["KEY_1", "KEY_2"]
 QR_PHOTO = "AgACAgUAAxkBAAIBI2sy425ldTgkZX1se6LIQOr6xZVEAAKUGWsb9seYVRs97Sk86faaAQADAgADeQADPQQ"         # "KEY"
 
