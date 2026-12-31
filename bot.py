@@ -223,9 +223,9 @@ def menu():
     packs = [button(name, f"pack:{i}", "primary") for i, name in enumerate(PACKS, 1)]
     rows = [packs[i:i + 2] for i in range(0, len(packs), 2)]
     rows.append([button("📖 How To Use", "how", "success"),
+                 button("🆘 Report Issue", "report", "danger")])
     if DEMO_LINK:
         rows.append([InlineKeyboardButton("🎬 Demo", url=DEMO_LINK, api_kwargs={"style": "primary"})])
-                 button("🆘 Report Issue", "report", "danger")])
     if data["proof"] or PROOF_LINK:
         rows.append([InlineKeyboardButton("✅ Proof 📢", url=data["proof"] or PROOF_LINK, api_kwargs={"style": "success"})])
     else:
