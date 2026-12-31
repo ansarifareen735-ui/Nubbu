@@ -39,7 +39,7 @@ DELETE_AFTER = 20  # seconds
 VIDEOS = {}
 DEMO_LINK = "https://t.me/+0HVhA6kebg8yNjc1"
 WELCOME_PHOTOS = []   # ["KEY_1", "KEY_2"]
-QR_PHOTO = "AgACAgUAAxkBAAIBI2sy425ldTgkZX1se6LIQOr6xZVEAAKUGWsb9seYVRs97Sk86faaAQADAgADeQADPQQ"         # "KEY"
+QR_PHOTO = "AgACAgUAAxkBAAMlazXQXGw2RRKmgnwYwjfg_eWzzxkAAmgWaxtzlrFV4hKO1YNG6MIBAAMCAAN5AAM9BA"         # "KEY"
 
 WELCOME = """🥂Premium Collection🥂
 
